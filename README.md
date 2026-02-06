@@ -1,4 +1,4 @@
-Online Library Management System — Documentation
+ONLINE  LIBRARY MANAGEMENT SYSTEM— Documentation
 1. Project Overview
 The Online Library Management System is a C++ Object-Oriented Programming (OOP) project designed to simulate basic library operations.
 The system allows librarians and users to manage books, search the catalog, borrow and return books, and maintain user records.
@@ -46,22 +46,22 @@ Functions
 * returnBook()
 3. Implemented Functionalities
 The system supports:
-✔ Adding new books
-✔ Removing books
-✔ Searching books by title or author
-✔ Registering users
-✔ Borrowing books
-✔ Returning books
-✔ Displaying book and user information
+. Adding new books
+. Removing books
+. Searching books by title or author
+. Registering users
+. Borrowing books
+. Returning books
+. Displaying book and user information
 4.Test Cases (Validation Strategy)
 A robust test suite was implemented to verify system reliability.
-✅ Positive Test Cases
+ Positive Test Cases
 * Add Book
 * Borrow Book
 * Return borrowed book
 * Remove Book
 * Search book by author
-❌ Negative Test Cases
+ Negative Test Cases
 * Add Book that alredy exists
 * Borrow Book that don't exist
 * Return non-borrowed book
