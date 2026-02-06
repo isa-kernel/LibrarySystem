@@ -1,0 +1,75 @@
+``POSITIVE TEST CASES``` 
+
+  
+
+Test Case 1: Add Book 
+
+Input: Book ID:"101", Title: "Programming_Dev", Author: "stephen Amell" 
+
+Expected Output: Book added successfully 
+
+  
+
+Test Case 2: Remove book 
+
+Expected Output: "Enter book ID" 
+
+Input: Book Id: "101" 
+
+Expected Output: Book  successfully removed 
+
+  
+
+Test Case 3: Borrow  Book 
+
+Input: User ID: "11", Book ID: "101" 
+
+Expected Output: Book borrowed successfully! 
+
+  
+
+Test Case 4: REturn Borrowed  Book 
+
+Input: User ID: "11", Book ID: "101" 
+
+Expected Output: Book returned successfully! 
+
+  
+
+Test Case 5: search book by author 
+
+Input: Enter Author: "Stephen Amell" 
+
+Expected Output:101 - Programming_Dev by "stephen Amell" [Available] 
+
+  
+
+  
+
+``NEGATIVE TEST CASES`` 
+
+  
+
+  
+
+Test Case 1: Borrow  Book THAT DON'T EXIST 
+
+Input: User ID: "11", Book ID: "100" 
+
+Expected Output: Book not found! 
+
+  
+
+Test Case 2: RETURN  Book THAT WASN'T BORROWED 
+
+Input: User ID: "11", Book ID: "101" 
+
+Expected Output: Book wasn't borrowed 
+
+  
+
+Test Case 2: Add book that already exists 
+
+Input: Book ID:"101", Title: "Programming_Dev", Author: "stephen Amell" 
+
+Expected Output: Book added successfully 
